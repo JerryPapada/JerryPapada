@@ -1,6 +1,6 @@
 # Gerasimos Papanikolaou-Ntais
 
-AI/ML and Telecom research. 
+AI/ML for Telecom research. 
 
 ## Areas of work
 
