@@ -8,7 +8,3 @@ AI/ML for Telecom research.
 - **Civic and geospatial software:** mapping, routing, and public-safety applications
 - **Applied AI:** machine learning, computer vision, and language-model tooling
 - **Software systems:** web applications, APIs, embedded projects, and systems programming
-
-## Featured public project
-
-- [Wi-Fi AP Placement & Localization Dataset creator & experiments](https://github.com/JerryPapada/wifi-ap-placement-localization-data)
